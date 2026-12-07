@@ -1,0 +1,3 @@
+window.CAHIER_CONFIG = {
+  supabaseUrl: "https://ksulevmaajuhehluedzk.supabase.co",
+  supabaseAnonKey: "sb_publishable_1uqJ9ae0WMBl4azGRA5TnA_Bxmx6VOh"
